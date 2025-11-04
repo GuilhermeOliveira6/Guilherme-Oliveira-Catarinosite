@@ -1,0 +1,258 @@
+/* Reset básico */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fdfdfd;
+  color: #333;
+  padding-top: 80px;
+}
+
+/* Centraliza todas as seções */
+section, header, footer {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Navegação centralizada */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #0077cc;
+  font-weight: bold;
+}
+
+/* Títulos */
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+/* Estilo do Cardápio Centralizado*/
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f0f0; 
+
+  color: #333;
+  text-align: center; 
+}
+
+header {
+  background-color: #8B0000;
+  color: white;
+  padding: 30px;
+}
+
+nav {
+  background-color: #dcdcdc; 
+  padding: 10px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #8B0000;
+  font-weight: bold;
+}
+
+section {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto; 
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+h2 {
+  color: #8B0000;
+  border-bottom: 2px solid #dcdcdc;
+  padding-bottom: 5px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  box-shadow: 0 0 5px #bbb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #555;
+}
+
+.preco {
+  color: #777;
+}
+
+.delivery-buttons {
+  margin-top: 30px;
+}
+
+.delivery-buttons a {
+  text-decoration: none;
+  margin: 10px;
+}
+
+.btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-ifood {
+  background-color: #EA1D2C;
+  color: white;
+}
+
+.btn-whatsapp {
+  background-color: #25D366;
+  color: white;
+}
+
+footer {
+  background-color: #8B0000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* Link de pedidos */
+#contato a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #0077cc;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+#contato a:hover {
+  background-color: #005fa3;
+}
+
+nav{
+  background-color: beige;
+  position:fixed;
+  top:0;
+  width: 100%;
+  left:0;
+}
+
+.menu{
+  list-style:none;
+  display:flex;
+  justify-content: center;
+  margin: 0px;
+  padding: 15px;
+}
+
+.menu li{
+  margin: 0px 15px;
+}
+
+.menu a{
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover{
+  color: green;
+}
+#conteudo{
+  font-size: 20px;
+}
+
+#conteudo ul{
+  list-style: #ffffff;
+}
+
+#introdução{
+  background-color: white;
+  margin: 10px 500px 0px 500px;
+  padding: 20px;
+  border: 5px solid black;
+}
+
+.timeline{
+  list-style: #ffffff;
+  border-left: 3px solid gray;
+  padding-left: 20px;
+  margin: 10px 450px 10px 450px;
+}
+
+.timeline li{
+  margin: 15px;
+}
+
+.timeline li:before{
+  content:"+";
+}
+.img:hover{
+  transition: all 0.4;
+  transform: scale(1,5);
+  border: Spx solid black;
+  cursor: pointer;
+  border-radius: 30px;
+}
+
+.eventos{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card{
+  background-color: aqua;
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rbga(0,0,0,0.1);
+  transition: all 0.2s;
+}
+/*media query para telas menores que 600px*/
+@media(max-width:600px){
+header h1{
+  font-size: 1.5em;
+  /*reduzir tirulo*/
+}
+header nav{
+/*menu vertical*/
+  gap:10px;
+  /*reduzir espaçamento*/
+}
+
+.produtos-contaoner{
+    flex-direction:column;
+    align-items: center;
+}
+
+.produto-card{
+    width: 90%;
+}
+}
+
+
+
